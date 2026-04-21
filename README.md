@@ -15,16 +15,16 @@ That is exactly why, the author also have shared the program [OpenSeeFace](https
 Just click set the permissions of both the `installer.sh` and `launcher.sh` to be launched as an application.
 If you don't know how to do that, just go to the folder in where you have the scripts, open the terminal and type:
 
-chmod +x installer.sh && chmod +x launcher.sh
+    chmod +x installer.sh && chmod +x launcher.sh
 
 After that, just launch the `installer.sh` first and after it finish just move inside the folder and launch the `launcher.sh` file. 
 You can do this by: 
 1. **Visually**. Open the OpenSeeFace folder that was created and click the right mouse button after selecting the `launcher.sh` file.
 2. **By command line**. Just paste this command on the terminal:
 
-cd OpenSeeFace && source ./launcher.sh
+    cd OpenSeeFace && source ./launcher.sh
 
-This will prompt you to choose a camera with a number, just pick one and test it. If the chosen camera isn't working, just try it with another one and test which one is the cam that you want to use (the webcam light will turn on).
+This will prompt you to choose a camera with a number, just pick one to test it. Afterwards it will ask you to type the desired port or use the default one (94345). If the chosen camera isn't working, just try it with another one and test which one is the cam that you want to use (the webcam light will turn on).
 **Note**: Not all cameras shown in the prompt actually works, I have found that some of them are just some kind of placeholder that the O.S. creates by itself.
 
 That's it. Have fun!.
